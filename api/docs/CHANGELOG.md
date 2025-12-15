@@ -78,7 +78,9 @@ keywords: "API, Docker, rcli, REST, documentation"
   to transition to the new response. The legacy fields are not populated if the
   `verbose` query parameter is used. Starting with API v1.53, the legacy fields
   will no longer be returned.
-* `POST /containers/create` accepts a new `apisocket` Mount type to automatically expose engine socket inside container 
+* `POST /containers/create` accepts a new `apisocket` Mount type to automatically expose engine socket inside container.
+  `isolation` let user select the mechanism used to expose the engine socket to container. `none` mounts the engine
+  socket without any restriction.
 
 ## v1.51 API changes
 
